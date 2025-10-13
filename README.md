@@ -7,7 +7,7 @@ Since I was young, I have found a strong love for coding that has only deepened 
 
 I think that programming involves more than just coding - it also requires addressing real-world issues, utilizing critical thinking, and adapting in a constantly changing industry. The motivation to learn, adapt, and push boundaries drives me, whether it's a new language, framework, or challenging project. 
 
-You can find a combination of m y personal projects, experiments, and collaborations on this GitHub. Every repository showcases my commitment to improving my skills and my love for building meaningful projects through coding. Feel free to discover, provide input, or communicate—I’m always receptive to fresh ideas and viewpoints. 
+You can find a combination of my personal projects, experiments, and collaborations on this GitHub. Every repository showcases my commitment to improving my skills and my love for building meaningful projects through coding. Feel free to discover, provide input, or communicate—I’m always receptive to fresh ideas and viewpoints. 
 
 Thank you for visiting and enjoy your coding! 🚀 
 
