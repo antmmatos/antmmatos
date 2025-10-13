@@ -1,7 +1,7 @@
 # Hello there! 👋 
 
 ### 📙 About Me:
-My name is António Matos, and I'm a **Software Engineering** student currently in my second year of college. 
+My name is António Matos, and I'm a **Software Engineering** student currently in my third year of college. 
 
 Since I was young, I have found a strong love for coding that has only deepened as I have gotten older. I started with a sense of curiosity, trying out coding to make ideas a reality, and soon developed a true passion for the creativity and logical thinking involved in software development. Every day, I eagerly embrace fresh challenges and chances to learn, eager to discover what I can innovate or enhance. 
 
