@@ -14,7 +14,7 @@ Thank you for visiting and enjoy your coding! 🚀
 ### 💡 Skills:
 - **Programming Languages:** TypeScript/JavaScript, Lua, C, C# and Python
 - **Frameworks/Libraries:** NextJS
-- **Databases:** MongoDB, MySQL and SQLServer
+- **Databases:** PostgreSQL, MySQL and MongoDB 
 
 ### ⭐ Info:
 - 📍 Location: Portugal
